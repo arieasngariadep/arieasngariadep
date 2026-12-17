@@ -1,10 +1,8 @@
 ![banner-a3p](./assets/banner.png)
 
 ## About Me
-Software Engineer with 3+ years of experience building end-to-end web applications and scalable distributed systems 
-serving 9M+ active users. Proficient in modern frontend development (React, Next) and high-performance backend 
-engineering (Quarkus, Spring Boot, NodeJs, ExpressJS, Laravel, ,Oracle, PostgreSQL). Proven track record in legacy 
-system modernization, optimizing API performance, and delivering responsive, user-centric digital solutions.  
+Software Engineer with 3+ years of experience building end-to-end web applications and scalable distributed systems. 
+Proficient in modern frontend development (React, Next) and high-performance backend engineering (Quarkus, Spring Boot, NodeJs, ExpressJS, Laravel, Oracle, PostgreSQL). Proven track record in legacy system modernization, optimizing API performance, and delivering responsive, user-centric digital solutions.  
 
 ## Tech Stacks
 <table>
