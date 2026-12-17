@@ -1,7 +1,7 @@
 ![banner-a3p](./assets/banner.png)
 
 ## About Me
-Software Engineer with 3+ years of experience in backend and full-stack development, well-versed in enterprise systems. Specializing in backend engineering with Java (Quarkus, Spring Boot) and JavaScript (Node.js, Express.js), with experience in frontend development using React and Next.js. Experienced in legacy system modernization, database migration, API development, and performance optimization, with a focus on building scalable, maintainable, and reliable software solutions.
+Software Engineer with 3+ years of experience in backend and full-stack development, well-versed in enterprise systems. Specializing in backend engineering with Java (Quarkus, Spring Boot) and JavaScript (Node.js, Express.js), with experience in frontend development using React and Next.js. Proven track record in legacy system modernization, cloud migration, API development, and performance optimization, with a focus on delivering scalable, maintainable, and reliable software solutions.
 
 ## Tech Stacks
 <table>
